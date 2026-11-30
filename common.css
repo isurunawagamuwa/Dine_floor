@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color:beige;
+    margin:0px;
+    font-family: 'Trebuchet MS', sans-serif;
+    
+}
+#navigation{
+    margin:0;
+    display:flex;  /*nav bar eka horizontal karaganna*/
+    align-items:center;
+    justify-content: space-between;
+    padding:15px 40px;
+    background-color: brown;
+    width: auto;
+    flex-wrap: wrap;
+    gap:15px;
+    }
+.logo{
+   font-size:25px;
+   font-weight:bold; 
+}
+#navi{
+    list-style: none;
+    display:flex;
+    gap:25px;
+    margin:0;
+    padding: 0;
+    flex-wrap: wrap; 
+    
+}
+.nav-link{
+    text-decoration: none;
+    color:white;
+    font-size: 15px;
+}
+.nav-link:hover {
+    color: beige; 
+}
